@@ -1,0 +1,16 @@
+.fondo {
+    background-color: aquamarine;
+}
+
+.mitexto {
+    font-size: 2.5em;
+    color:blueviolet
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 20px;
+}
+
+.enlaces {
+    font-size: 3em;
+}
